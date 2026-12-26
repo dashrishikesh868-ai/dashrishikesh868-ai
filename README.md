@@ -1,11 +1,22 @@
-# 💫 Hi 👋, I'm Hrishikesh Das
 
+<div align="center">
 
-Email Me 👉 ✉️ **dashrishikesh868@gmail.com**  😊😊
+# 👋 Hi, I'm Hrishikesh Das
 
-- 📫 **How to reach me:** dashrishikesh868@gmail.com
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+### 💻 B.Tech CSE(AI-ML) Student | Developer | Tech Enthusiast
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Exploring+AI+%26+Technology;Learning+%7C+Building+%7C+Growing" />
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🤖 Interested in Artificial Intelligence
+- 💡 Exploring new technologies and development
+- 🌱 Always learning and improving
+- 🎯 Focused on building meaningful projects
 
 
 
